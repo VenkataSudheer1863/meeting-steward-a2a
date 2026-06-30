@@ -1,0 +1,75 @@
+# Meeting Steward A2A - Sample Transcript
+
+The following is a sample meeting transcript that can be used to test the system:
+
+---
+
+**Project Planning Meeting - January 15, 2025**
+
+*Participants: Sarah (Project Manager), Mike (Developer), Lisa (Designer), Tom (QA)*
+
+**Sarah**: Good morning everyone. Thanks for joining today's planning session. We need to finalize our Q1 roadmap and make some key decisions about the new feature releases.
+
+**Mike**: Morning Sarah. I've been reviewing the technical requirements and I think we should prioritize the API integration first.
+
+**Lisa**: I agree with Mike. The design mockups for the new dashboard are ready, but they depend on the API being functional.
+
+**Sarah**: That's a good point. Let's make it official then - we'll prioritize the API integration for the first sprint of Q1. Mike, can you lead that effort?
+
+**Mike**: Absolutely. I'll need about two weeks to complete it. I should have it done by end of January.
+
+**Tom**: From a QA perspective, I'd like to start testing as soon as the API is in staging. Can we set up a test environment by next week?
+
+**Mike**: Yeah, I can have a basic test environment ready by next Friday.
+
+**Sarah**: Perfect. Tom, you'll own the testing plan. Please have your test cases documented by the end of this week so we're ready when Mike delivers the staging environment.
+
+**Tom**: Will do. I'll send the test plan to everyone by Thursday.
+
+**Lisa**: Once the API is stable, how long will we need for the UI implementation?
+
+**Sarah**: Good question. Lisa, based on your current workload, what's realistic?
+
+**Lisa**: I think I can complete the dashboard UI in one sprint - about two weeks after the API is finalized. So we're looking at mid to late February for the complete feature.
+
+**Mike**: One thing we should address - we need to decide on the authentication method. Should we use OAuth or JWT tokens?
+
+**Sarah**: That's an important decision. What are your recommendations?
+
+**Mike**: I'd recommend OAuth 2.0. It's more secure and gives us better flexibility for future integrations.
+
+**Lisa**: Will that impact the UI timeline at all?
+
+**Mike**: Not significantly. The frontend implementation is similar for both approaches.
+
+**Sarah**: Okay, let's go with OAuth 2.0 then. Mike, that's your call as the technical lead. Document the authentication architecture and share it with the team by Monday.
+
+**Tom**: We should also discuss the performance requirements. What's our target response time for the API?
+
+**Mike**: Our SLA should be under 200 milliseconds for 95% of requests. I'll build in caching to ensure we meet that.
+
+**Sarah**: Excellent. Let me summarize what we've decided today. First, API integration is our top priority for Q1. Second, we're using OAuth 2.0 for authentication. Third, our timeline is: test environment by next Friday, API completion by end of January, and full dashboard release by mid-February.
+
+**Mike**: One more thing - I'll need Lisa's help with the API response format. Can we schedule a quick design sync?
+
+**Lisa**: Sure, how about tomorrow at 2 PM?
+
+**Mike**: Perfect, I'll send a calendar invite.
+
+**Sarah**: Great. Any other concerns before we wrap up?
+
+**Tom**: Just one - should I plan for load testing as well, or just functional testing?
+
+**Sarah**: Good catch. Yes, include load testing. We need to validate the 200ms response time target.
+
+**Tom**: Got it. I'll add that to the test plan.
+
+**Sarah**: Alright, I think we're good. Thanks everyone. Let's reconvene next Tuesday to check on progress. Meeting adjourned.
+
+---
+
+**Action Items Summary:**
+- Mike: Deliver test environment by next Friday, complete API by end of January, document authentication architecture by Monday
+- Tom: Submit test plan by Thursday, conduct load testing
+- Lisa: Complete dashboard UI by mid-February, attend design sync tomorrow at 2 PM
+- Sarah: Schedule follow-up meeting for next Tuesday

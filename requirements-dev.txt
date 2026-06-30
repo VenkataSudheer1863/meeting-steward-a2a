@@ -1,0 +1,15 @@
+# Development Dependencies for Meeting Steward A2A
+# Install with: pip install -r requirements-dev.txt
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Code Quality
+black>=24.0.0
+ruff>=0.4.0
+mypy>=1.0.0
+
+# Development Tools
+ipython>=8.0.0
+jupyter>=1.0.0
